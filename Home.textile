@@ -1,3 +1,0 @@
-This is a forked repository. Have a look at
-        "AnthonyEgerton's NSubstitute wiki":/AnthonyEgerton/NSubstitute
-        for more information.
