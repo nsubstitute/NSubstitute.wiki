@@ -5,3 +5,4 @@ If you'd like to contribute to NSubstitute, please post to the [Google group](ht
 ## Working with the source code
 * [[Prerequisites]]
 * [[Working with documentation]]
+* [[Silverlight port]]
