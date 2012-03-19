@@ -15,3 +15,5 @@ Of course if inspiration hits you in the wee late hours, feel free to crank out 
 * It will make things easier for us if you try and get your change to follow a similar style to the code around it.
 * We appreciate all patches and pull requests, but are conscious of the fact projects are defined just as much by what features they choose to exclude as what features they include. For this reason we can't guarantee that all patches will be included. 
 
+### Dev style notes
+* For unit tests/specs, don't use NSubstitute for mocking. Take a look at the `MockingAdaptor` class. We use this in unit tests by calling `mock<T>()` to create a mock. Under the hood this uses Rhino Mocks, just so we test using something independent from NSubstitute's implementation. For acceptance tests/specs, NSubstitute should be used directly (as that's what's being tested).
