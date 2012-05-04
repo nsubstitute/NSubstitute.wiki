@@ -11,3 +11,5 @@
 * Announce (mailing list, twitter, and unleash carrier pidgeons to spread the joyous news).
 * ...
 * Profit!
+
+*Note:* I had trouble with jekyll v0.11.2 on Windows & Ruby193 (maruku would give undefined method errors). I had to `gem install jekyll --version '0.11.0'` and then uninstall version 0.11.2 using `gem uninstall jekyll` to get it to work.
