@@ -6,7 +6,7 @@
 * Test nuget package on a project using a local repository.
 * Push final commit and tags to main repo.
 * Upload release to github.
-* Push release to nuget.
+* Push release to nuget: `nuget push (path_to_pkg)`.
 * Publish website (built to output dir).
 * Announce (mailing list, twitter, and unleash carrier pidgeons to spread the joyous news).
 * ...
