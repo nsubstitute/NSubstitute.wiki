@@ -6,3 +6,4 @@ If you'd like to contribute to NSubstitute, please take a look at our [Contribut
 * [[Prerequisites]]
 * [[Working with documentation]]
 * [[Silverlight port]]
+* [[Release procedure]]
