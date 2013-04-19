@@ -1,5 +1,4 @@
 * Move unreleased changes in CHANGELOG to new version heading.
-* Update source/docs/index.html to point to new ZIP file to download (NSubstitute-x.x.0.0.zip)
 * Ensure BreakingChanges.txt up to date and move unreleased breaking changes to new version heading.
 * Ensure Acknowledgements up to date.
 * Make final commit and tag this commit as "vx.y.z" (z changes on patches, y on new features or minor changes to behaviour, x for breaking API changes).
@@ -8,7 +7,7 @@
 * Push final commit and tags to main repo.
 * Push release to nuget: `nuget push (path_to_pkg)`.
 * Copy release ZIP from output to `Source/Docs/Downloads`
-* Update download link on website to point to download (`Sources/Docs/Index.html`)
+* Update source/docs/index.html to point to new ZIP file to download (NSubstitute-x.x.0.0.zip)
 * Commit website changes
 * Re-build and publish website (built to output dir).
 * Announce (mailing list, twitter, and unleash carrier pidgeons to spread the joyous news). Be sure to credit people who contributed to the release!
