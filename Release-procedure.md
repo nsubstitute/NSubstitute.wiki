@@ -5,7 +5,7 @@
 * Build using: `build.sh config=Release target=ALL deploy generate_docs`. This will build to output/release.
 * Test nuget package on a project using a local repository.
 * Push final commit and tags to main repo.
-* Push release to nuget: `nuget push (path_to_pkg)`.
+* Push release to nuget: `nuget push (path_to_pkg)`. (Make sure nuget.exe is up-to-date first! `nuget update -self`)
 * Copy release ZIP from output to `Source/Docs/Downloads`
 * Update source/docs/index.html to point to new ZIP file to download (NSubstitute-x.x.0.0.zip)
 * Commit website changes
