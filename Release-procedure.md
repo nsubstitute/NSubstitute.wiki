@@ -10,7 +10,7 @@
 * Update source/docs/index.html to point to new ZIP file to download (NSubstitute-x.x.0.0.zip)
 * Commit website changes
 * Re-build and publish website (built to output dir).
-* Announce (mailing list, twitter, and unleash carrier pidgeons to spread the joyous news). Be sure to credit people who contributed to the release!
+* Announce (mailing list, twitter, and unleash carrier pigeons to spread the joyous news). Be sure to credit people who contributed to the release!
 * ...
 * Profit!
 
