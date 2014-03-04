@@ -8,8 +8,8 @@
 * Push release to nuget: `nuget push (path_to_pkg)`. (Make sure nuget.exe is up-to-date first! `nuget update -self`)
 * Copy release ZIP from output to `Source/Docs/Downloads`
 * Update source/docs/index.html to point to new ZIP file to download (NSubstitute-x.x.0.0.zip)
-* Commit website changes
-* Re-build and publish website (built to output dir).
+* Commit website changes and push to repo
+* Re-build and publish [website](https://github.com/nsubstitute/nsubstitute.github.com) (built to output dir).
 * Announce (mailing list, twitter, and unleash carrier pigeons to spread the joyous news). Be sure to credit people who contributed to the release!
 * ...
 * Profit!
