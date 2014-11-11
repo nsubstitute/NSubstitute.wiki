@@ -2,7 +2,7 @@
 * Ensure BreakingChanges.txt up to date and move unreleased breaking changes to new version heading.
 * Ensure Acknowledgements up to date.
 * Make final commit and tag this commit as "vx.y.z" (z changes on patches, y on new features or minor changes to behaviour, x for breaking API changes).
-* Build using: `build.sh config=Release target=ALL deploy generate_docs`. This will build to output/release.
+* Build using: `build.sh config=Release target=ALL deploy generate_docs`. Or for FAKE build: `build-fake.sh All mode=Release targets=ALL`. This will build to output/release.
 * Test nuget package on a project using a local repository.
 * Push final commit and tags to main repo.
 * Push release to nuget: `nuget push (path_to_pkg)`. (Make sure nuget.exe is up-to-date first! `nuget update -self`)
