@@ -5,7 +5,7 @@
 * Build using: `./build.sh All mode=Release targets=ALL`. This will build to output/release. (This is for Git bash shell on Windows; otherwise try `build.bat`)
 * Test nuget package on a project using a local repository.
 * Push final commit and tags to main repo.
-* Push release to nuget: `nuget push (path_to_pkg)`. (Make sure nuget.exe is up-to-date first! `nuget update -self`)
+* Push release to nuget: `ThirdParty\NuGet\NuGet.exe push (path to .nupkg) -Source https://www.nuget.org/api/v2/package`. (Make sure nuget.exe is up-to-date first! `nuget update -self`)
 * Copy release ZIP from output to `Source/Docs/Downloads`
 * Update source/docs/index.html to point to new ZIP file to download (NSubstitute-x.x.0.0.zip)
 * Commit website changes and push to repo
