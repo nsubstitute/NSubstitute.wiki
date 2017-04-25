@@ -1,7 +1,7 @@
 * Move unreleased changes in CHANGELOG to new version heading.
 * Ensure BreakingChanges.txt up to date and move unreleased breaking changes to new version heading.
 * Ensure Acknowledgements up to date.
-* Make final commit and tag this commit as "vx.y.z" (z changes on patches, y on new features or minor changes to behaviour, x for breaking API changes). For the rare occasions when a pre-release package is required, can use `(alpha|beta|rc)x.y.z`.
+* Make final commit and tag this commit as "vx.y.z" (z changes on patches, y on new features or minor changes to behaviour, x for breaking API changes). The tag message should be "NSubstitute x.y.z". For the rare occasions when a pre-release package is required, can use `(alpha|beta|rc)x.y.z`.
 * Build using: `./build.sh All mode=Release targets=ALL`. This will build to output/release. (This is for Git bash shell on Windows; otherwise try `build.bat`)
 * Test nuget package on a project using a local repository.
 * Push final commit and tags to main repo.
