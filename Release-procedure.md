@@ -1,3 +1,20 @@
+# Current
+
+* Move unreleased changes in CHANGELOG to new version heading.
+* Ensure BreakingChanges.txt up to date and move unreleased breaking changes to new version heading.
+* Ensure Acknowledgements up to date.
+* Make final commit and tag this commit as "vx.y.z" (z changes on patches, y on new features or minor changes to behaviour, x for breaking API changes). The tag message should be "NSubstitute x.y.z".
+* Build using: `./build.sh All configuration=Release`. This will build to output/release. (This is for Git bash shell on Windows; otherwise try `./build/build.bat`)
+* Test nuget package on a project using a local repository.
+* Push final commit and tags to main repo.
+* Push release to nuget: `build\NuGet.exe push "bin/release/NSubstitute/NSubstitute.*.nupkg" -Source https://www.nuget.org/api/v2/package`. (Make sure nuget.exe is up-to-date first! `nuget update -self`)
+* Publish [website](https://github.com/nsubstitute/nsubstitute.github.com) (built to output dir, `bin/Release/nsubstitute.github.com`).
+* Announce (mailing list, twitter, and unleash carrier pigeons to spread the joyous news). Be sure to credit people who contributed to the release!
+* ...
+* Profit!
+
+# Prior to 3.x
+
 * Move unreleased changes in CHANGELOG to new version heading.
 * Ensure BreakingChanges.txt up to date and move unreleased breaking changes to new version heading.
 * Ensure Acknowledgements up to date.
