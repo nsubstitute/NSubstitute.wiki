@@ -1,9 +1,9 @@
-After installing the [[Prerequisites]], you should be able to go to `Source/Docs/` from the command line and run `jekyll --server --auto`, then access the existing documentation via `http://localhost:4000/`.
+After installing the [[Prerequisites]], you should be able to go to `docs/` from the command line and run `jekyll --server --auto`, then access the existing documentation via `http://localhost:4000/`.
 
-Alternatively, to browse the docs after the site is built, you can run `ruby -run -ehttpd Output/Release/nsubstitute.github.com -p8000` (when the project is built in release mode).
+Alternatively, to browse the docs after the site is built, you can run `ruby -run -ehttpd bin/Release/nsubstitute.github.com -p8000` (when the project is built in release mode).
 
 ## Adding a help page
-To add a new page, create a new file in the `Source/Docs/help/_posts` with the file name `yyyy-mm-dd-title.markdown`. The date is only important to order the documents when listed, the precise value does not matter. The file must start with some preamble:
+To add a new page, create a new file in the `docs/help/_posts` with the file name `yyyy-mm-dd-title.markdown`. The date is only important to order the documents when listed, the precise value does not matter. The file must start with some preamble:
 
     ---
     title: The title (edit this to whatever you like; but don't change the layout)
