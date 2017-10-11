@@ -5,5 +5,4 @@ If you'd like to contribute to NSubstitute, please take a look at our [Contribut
 ## Working with the source code
 * [[Prerequisites]]
 * [[Working with documentation]]
-* [[Silverlight port]]
 * [[Release procedure]]
