@@ -1,4 +1,4 @@
-A full build of NSubstitute, including document/website generation and packaging, requires the following (in addition to .NET 4.0 development tools):
+A full build of NSubstitute, including document/website generation and packaging, requires the following (in addition to .NET development tools):
 
 * [Git](http://git-scm.com/). Git will need to be on your path to work with the project build script.
 * *[Optional]* To build the documentation as well, you'll need [Ruby 1.9+](http://ruby-lang.org) (using [RubyInstaller for Windows](http://rubyinstaller.org/) is probably easiest), the [RubyInstaller DevKit](http://rubyinstaller.org/add-ons/devkit/) (see [wiki](http://github.com/oneclick/rubyinstaller/wiki/Development-Kit) for details) and [bundler](http://gembundler.com/). Running `bundle install` will then fetch the required dependencies. You can get away without this if you don't need to generate the documentation website.
