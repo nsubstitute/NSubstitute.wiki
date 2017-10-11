@@ -4,7 +4,7 @@
 We love those. Fork and fix away!
 
 ### New features or enhancements
-It's a good idea to [raise an issue](https://github.com/nsubstitute/NSubstitute/issues/new) with the details of the intended change. This helps maintain project coherence and avoid duplication of effort.
+It's a good idea to [raise an issue](https://github.com/nsubstitute/NSubstitute/issues/new) with the details of the intended change before starting work. This helps maintain project coherence and avoid duplication of effort.
 
 Of course if inspiration hits you in the wee late hours, feel free to crank out a change and send it on to us. 
 
