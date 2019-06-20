@@ -4,7 +4,7 @@
 * Ensure BreakingChanges.txt up to date and move unreleased breaking changes to new version heading.
 * Ensure Acknowledgements up to date.
 * Make final commit and tag this commit as "vx.y.z" (z changes on patches, y on new features or minor changes to behaviour, x for breaking API changes). The tag message should be "NSubstitute x.y.z".
-* Build using: `CONFIGURATION=Release ./build.sh --target Build` from the `./build` directory. This will build to output/release.
+* Build using: `CONFIGURATION=Release ./build.sh --target All` from the `./build` directory. This will build to output/release.
     * This is for Git bash shell on Windows; otherwise try `./build/build.bat`
     * Needs Ruby and `bundle install` first. See [Prerequisites](Prerequisites) for Ruby install info. This is just for the documentation generation. If doc generation fails it could be because gems have changed; try `bundle install` again.
 * Test nuget package on a project using a local repository.
