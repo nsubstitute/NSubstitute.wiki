@@ -7,6 +7,7 @@
 * Build using: `CONFIGURATION=Release ./build.sh --target All` from the `./build` directory. This will build to output/release.
     * This is for Git bash shell on Windows; otherwise try `./build/build.bat`
     * Needs Ruby and `bundle install` first. See [Prerequisites](Prerequisites) for Ruby install info. This is just for the documentation generation. If doc generation fails it could be because gems have changed; try `bundle install` again.
+    * Alternatively can grab the build from [AppVeyor](https://ci.appveyor.com/project/NSubstitute/nsubstitute) after pushing.
 * Test nuget package on a project using a local repository.
 * Push final commit and tags to main repo.
 * Push release to nuget: `dotnet nuget push "bin/release/NSubstitute/NSubstitute.x.y.z.nupkg" --source=https://www.nuget.org/api/v2/package` where `x.y.z` - package version.
