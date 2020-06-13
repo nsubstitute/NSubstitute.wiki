@@ -9,7 +9,7 @@
     * Needs Ruby and `bundle install` first. See [Prerequisites](Prerequisites) for Ruby install info. This is just for the documentation generation. If doc generation fails it could be because gems have changed; try `bundle install` again.
     * Alternatively can grab the build from [AppVeyor](https://ci.appveyor.com/project/NSubstitute/nsubstitute) after pushing.
 * Test nuget package on a project using a local repository.
-* Push final commit and tags to main repo.
+* Push final commit and tags to main repo: `git push upstream && git push upstream --tags` (where `upstream` is main repo remote)
 * Push release to nuget: `dotnet nuget push "bin/release/NSubstitute/NSubstitute.x.y.z.nupkg" --source=https://www.nuget.org/api/v2/package` where `x.y.z` - package version.
 * Publish [website](https://github.com/nsubstitute/nsubstitute.github.com) (built to output dir, `bin/Release/nsubstitute.github.com`).
 * Announce (mailing list, twitter, and unleash carrier pigeons to spread the joyous news). Be sure to credit people who contributed to the release!
