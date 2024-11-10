@@ -12,11 +12,13 @@
 
 ***
 
+# Previous procedures
+
 <details>
 
 <summary>Previous procedures (prior to 5.3)</summary>
 
-# 5.2 to 3.x
+## 5.2 to 3.x
 
 * Move unreleased changes in CHANGELOG to new version heading.
 * Ensure BreakingChanges.txt up to date and move unreleased breaking changes to new version heading.
@@ -53,7 +55,7 @@
 * ...
 * Profit!
 
-# Prior to 3.x
+## Prior to 3.x
 
 * Move unreleased changes in CHANGELOG to new version heading.
 * Ensure BreakingChanges.txt up to date and move unreleased breaking changes to new version heading.
