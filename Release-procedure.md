@@ -12,7 +12,7 @@
 
 ***
 
-# Previous procedures
+# Archived procedures
 
 <details>
 
@@ -38,7 +38,7 @@
 
 ----
 
-# Prior to 4.1
+## Prior to 4.1
 
 * Move unreleased changes in CHANGELOG to new version heading.
 * Ensure BreakingChanges.txt up to date and move unreleased breaking changes to new version heading.
