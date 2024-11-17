@@ -7,18 +7,22 @@ Release documentation:
 2) Publish website (built to output dir, bin/Release/nsubstitute.github.com).
 
 Release packages:
-
-* Move unreleased changes in CHANGELOG to new version heading.
-* Ensure BreakingChanges.txt up to date and move unreleased breaking changes to new version heading.
-* Ensure Acknowledgements up to date.
-* Make final commit for release. (need to update `<Version>x.y.z</Version>` inside NSubstitute.csproj)
-* Run "Release packages" build
-* Create GitHub release and push tag for final commit as "vx.y.z" (z changes on patches, y on new features or minor changes to behaviour, x for breaking API changes). The tag message should be "NSubstitute x.y.z".
+1) Move unreleased changes in CHANGELOG to new version heading.
+2) Ensure BreakingChanges.txt up to date and move unreleased breaking changes to new version heading.
+3) Ensure Acknowledgements up to date.
+4) Make final commit for release. (need to update `<Version>x.y.z</Version>` inside NSubstitute.csproj)
+5) Run "Release packages" build
+6) Create GitHub release and push tag for final commit as "vx.y.z" (z changes on patches, y on new features or minor changes to behaviour, x for breaking API changes). The tag message should be "NSubstitute x.y.z".
     - Can get GitHub release to generate initial release notes, then tweak as required. See previous releases for examples.
     - Be sure to credit people who contributed to the release!
-* Grab release from [release build action](https://github.com/nsubstitute/NSubstitute/actions/workflows/release_build.yml) and push release to nuget: `dotnet nuget push "bin/release/NSubstitute/NSubstitute.x.y.z.nupkg" --source=https://www.nuget.org/api/v2/package` where `x.y.z` - package version.
-* Publish [website](https://github.com/nsubstitute/nsubstitute.github.com) (built to output dir, `bin/Release/nsubstitute.github.com`).
+7) Grab release from [release build action](https://github.com/nsubstitute/NSubstitute/actions/workflows/release_build.yml) and push release to nuget: `dotnet nuget push "bin/release/NSubstitute/NSubstitute.x.y.z.nupkg" --source=https://www.nuget.org/api/v2/package` where `x.y.z` - package version.
+8) Publish [website](https://github.com/nsubstitute/nsubstitute.github.com) (built to output dir, `bin/Release/nsubstitute.github.com`).
 
+How to release get packages for internal testing before release to nuget:
+1) Just run "Release packages" build and get current packages for current version from main
+
+How to release for "beta\alpha\e.t.c" packages:
+1) Use normal release package process but with prerelease version. For example: `<Version>6.0.0-beta1</Version>`
 
 # Archived procedures
 
