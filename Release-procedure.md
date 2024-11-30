@@ -1,12 +1,7 @@
 
-
 # Current
 
-Release documentation:
-1) Run "Release documentation" build
-2) Publish website (built to output dir, bin/Release/nsubstitute.github.com).
-
-Release packages:
+## Release packages
 1) Move unreleased changes in CHANGELOG to new version heading.
 2) Ensure BreakingChanges.txt up to date and move unreleased breaking changes to new version heading.
 3) Ensure Acknowledgements up to date.
@@ -18,11 +13,16 @@ Release packages:
 7) Grab release from [release build action](https://github.com/nsubstitute/NSubstitute/actions/workflows/release_build.yml) and push release to nuget: `dotnet nuget push "bin/release/NSubstitute/NSubstitute.x.y.z.nupkg" --source=https://www.nuget.org/api/v2/package` where `x.y.z` - package version.
 8) Publish [website](https://github.com/nsubstitute/nsubstitute.github.com) (built to output dir, `bin/Release/nsubstitute.github.com`).
 
-How to release get packages for internal testing before release to nuget:
-1) Just run "Release packages" build and get current packages for current version from main
+## Release documentation
+1) Run "Release documentation" build
+2) Publish website (built to output dir, bin/Release/nsubstitute.github.com).
 
-How to release for "beta\alpha\e.t.c" packages:
-1) Use normal release package process but with prerelease version. For example: `<Version>6.0.0-beta1</Version>`
+## Other builds
+
+* Build release package for internal testing before release to nuget:
+    - Run "Release packages" build and get current packages for current version from main
+* Build beta, alpha, etc. release packages:
+    - Use normal release package process but with pre-release version. For example: `<Version>6.0.0-beta1</Version>`
 
 # Archived procedures
 
