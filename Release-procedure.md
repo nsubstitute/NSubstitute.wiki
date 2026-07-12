@@ -8,7 +8,7 @@
 4) Update `<Version>x.y.z</Version>` inside NSubstitute.csproj.
 5) Make final commit for release.
 6) Run "Release packages" build
-7) Create GitHub release and push tag for final commit as "vx.y.z" (z changes on patches, y on new features or minor changes to behaviour, x for breaking API changes). The tag message should be "NSubstitute x.y.z".
+7) Create [GitHub release](https://github.com/nsubstitute/NSubstitute/releases) and push tag for final commit as "vx.y.z" (z changes on patches, y on new features or minor changes to behaviour, x for breaking API changes). The tag message should be "NSubstitute x.y.z".
     - Can get GitHub release to generate initial release notes, then tweak as required. See previous releases for examples.
     - Be sure to credit people who contributed to the release!
 8) Grab release from [release build action](https://github.com/nsubstitute/NSubstitute/actions/workflows/release_build.yml) and push release to nuget: `dotnet nuget push "bin/release/NSubstitute/NSubstitute.x.y.z.nupkg" --source=https://www.nuget.org/api/v2/package` where `x.y.z` - package version.
