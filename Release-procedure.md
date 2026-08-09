@@ -2,21 +2,20 @@
 # Current
 
 ## Release packages
-1) Move unreleased changes in CHANGELOG to new version heading.
-2) Ensure BreakingChanges.txt up to date and move unreleased breaking changes to new version heading.
-3) Ensure Acknowledgements up to date.
-4) Update `<Version>x.y.z</Version>` inside NSubstitute.csproj.
-5) Make final commit for release.
-6) Create [GitHub release](https://github.com/nsubstitute/NSubstitute/releases) and push tag for final commit as "vx.y.z" (z changes on patches, y on new features or minor changes to behaviour, x for breaking API changes). The tag message should be "NSubstitute x.y.z".
+1. Move unreleased changes in CHANGELOG to new version heading.
+1. Ensure BreakingChanges.txt up to date and move unreleased breaking changes to new version heading.
+1. Ensure Acknowledgements up to date.
+1. Make final commit for release.
+1. Create [GitHub release](https://github.com/nsubstitute/NSubstitute/releases) and push tag for final commit as "vx.y.z" (z changes on patches, y on new features or minor changes to behaviour, x for breaking API changes). The tag message should be "NSubstitute x.y.z".
     - Can get GitHub release to generate initial release notes, then tweak as required. See previous releases for examples.
     - Be sure to credit people who contributed to the release!
-7) Run "Release packages" build for created tag
-8) Grab release from [release build action](https://github.com/nsubstitute/NSubstitute/actions/workflows/release_build.yml) and push release to nuget: `dotnet nuget push "bin/release/NSubstitute/NSubstitute.x.y.z.nupkg" --source=https://www.nuget.org/api/v2/package` where `x.y.z` - package version.
-9) Publish [website](https://github.com/nsubstitute/nsubstitute.github.com) (built to output dir, `bin/Release/nsubstitute.github.com`).
+1. Once GitHub release is published, this will push the release tag and trigger the [release build action](https://github.com/nsubstitute/NSubstitute/actions/workflows/release_build.yml) with will push the release to nuget.
+1. Release documentation (see below.)
 
 ## Release documentation
-1) Run "Release documentation" build
-2) Publish website (built to output dir, bin/Release/nsubstitute.github.com).
+
+1. Run "Release documentation" build
+1. Publish [website](https://github.com/nsubstitute/nsubstitute.github.com) (built to output dir, bin/Release/nsubstitute.github.com).
 
 ## Other builds
 
