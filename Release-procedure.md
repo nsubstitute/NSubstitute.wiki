@@ -2,7 +2,6 @@
 # Current
 
 ## Release packages
-1. Move unreleased changes in CHANGELOG to new version heading.
 1. Ensure BreakingChanges.txt up to date and move unreleased breaking changes to new version heading.
 1. Ensure Acknowledgements up to date.
 1. Make final commit for release.
