@@ -5,10 +5,10 @@
 1. Ensure BreakingChanges.txt up to date and move unreleased breaking changes to new version heading.
 1. Ensure Acknowledgements up to date.
 1. Make final commit for release.
-1. Create [GitHub release](https://github.com/nsubstitute/NSubstitute/releases) and push tag for final commit as "vx.y.z" (z changes on patches, y on new features or minor changes to behaviour, x for breaking API changes). The tag message should be "NSubstitute x.y.z".
+1. Create [GitHub release](https://github.com/nsubstitute/NSubstitute/releases) and push tag for final commit as "vx.y.z" (z changes on patches, y on new features or minor changes to behaviour, x for breaking API changes).
     - Can get GitHub release to generate initial release notes, then tweak as required. See previous releases for examples.
     - Be sure to credit people who contributed to the release!
-1. Once GitHub release is published, this will push the release tag and trigger the [release build action](https://github.com/nsubstitute/NSubstitute/actions/workflows/release_build.yml) with will push the release to nuget.
+1. Once GitHub release is published, this will push the release tag and trigger the [release build action](https://github.com/nsubstitute/NSubstitute/actions/workflows/release_build.yml) which will push the release to nuget.
 1. Release documentation (see below.)
 
 ## Release documentation
